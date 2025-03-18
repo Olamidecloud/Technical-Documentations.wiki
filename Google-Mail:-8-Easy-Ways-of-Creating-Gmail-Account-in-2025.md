@@ -62,7 +62,7 @@ You are all set, and you can start receiving emails, and sending emails
 ## Results
 At this point, you should have learnt by now how to create a Google mail account, step-by-step, so sign up today and stay connected!
 
-## Frequently Asked Questions
+## FAQs
 ### Q1: What are the requirements to open a Gmail account?
 To open a Gmail account, you'll need to provide a valid first and last name, a unique username (email address), a strong password, and a recovery email address and phone number (optional).
 
