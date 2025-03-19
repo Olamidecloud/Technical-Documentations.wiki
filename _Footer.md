@@ -1,1 +1,1 @@
-Disclaimer: This is example software documentation and help content on GitHub Wiki for Melody Plan's technical writing portfolio. Melody Plan is not affiliated with Discord in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of January 21, 2023.
+Disclaimer: This is only an example software documentation and help content on GitHub Wiki for Olamidecloud's technical writing portfolio. Olamide is not affiliated with Software Developer or Copyright Owner in any way. This is for example purposes only. Thank you
