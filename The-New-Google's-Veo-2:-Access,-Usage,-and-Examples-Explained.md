@@ -98,3 +98,9 @@ A journalist can use Veo 2 to quickly edit and publish breaking news videos. The
 
 This allows journalists to publish high-quality news reports faster on platforms like YouTube, Twitter, or online news sites.
 
+<div align=”left”>
+             <a href=https://www.youtube.com/watch?v=tZ4N0ghTG1w">
+                        <img src="https://img.youtube.com/vi/tZ4N0ghTG1w/o.jpg" style=”width:100%;”>
+             </a>
+</div>
+
