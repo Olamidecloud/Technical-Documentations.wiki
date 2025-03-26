@@ -2,7 +2,7 @@
 1. [Introduction](#Introduction)
 2. [What is Google Veo 2](#What-is-Google-Veo-2)
 3. [How to Access Google Veo 2](#How-to-Access-Google-Veo-2)
-4. [Real-Life Applications of Google Veo 2](#Real-Life-Applications-of-Google-Veo-2)
+4. [Real Life Applications of Google Veo 2](#Real-Life-Applications-of-Google-Veo-2)
 
 
 # Introduction
