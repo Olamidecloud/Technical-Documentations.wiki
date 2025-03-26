@@ -2,7 +2,7 @@
 1. [Introduction](#Introduction)
 2. [What is Google Veo 2](#What-is-Google-Veo-2)
 3. [How to Access Google Veo 2](#How-to-Access-Google-Veo-2)
-4. [Sign Up for Beta Access](#Sign-Up-for-Beta-Access)
+4. [1. Sign Up for Beta Access](#1.-Sign-Up-for-Beta-Access)
 5. [Access via Google Cloud Platform](#Access-via-Google-Cloud-Platform)
 6. [Subscription Plans & Pricing](#Subscription-Plans-&-Pricing)
 7. [Seamless Integration with Google Services](#Seamless-Integration-with-Google-Services)
