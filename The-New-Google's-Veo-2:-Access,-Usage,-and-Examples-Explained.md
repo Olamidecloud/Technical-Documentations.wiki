@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Introduction](#Introduction)
 2. [What is Google Veo 2](#What-is-Google-Veo-2)
-3. [How to Access Google's Veo 2](#How-to-Access-Google's-Veo-2)
+3. [How to Access Google Veo 2](#How-to-Access-Google-Veo-2)
 4. [Sign Up for Beta Access](#Sign-Up-for-Beta-Access)
 5. [Access via Google Cloud Platform](#Access-via-Google-Cloud-Platform)
 6. [Subscription Plans & Pricing](#Subscription-Plans-&-Pricing)
@@ -32,7 +32,7 @@ Unlike traditional video editing software that requires technical skills, Veo 2 
 4. Generates captions and subtitles in multiple languages, improving accessibility and audience reach.
 5. Optimizes color grading, lighting, and other visual elements to create professional-quality videos.
 
-## How to Access Google’s Veo 2
+## How to Access Google Veo 2
 
 Veo 2 is currently in the early stages of its release. However, Google has granted access to a limited group of users, including content creators, businesses, and media professionals. If you want to access Veo 2, follow these steps:
 
