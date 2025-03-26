@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [What is Google's Veo 2](#What-is-Google's-Veo-2)
+2. [What is Google Veo 2](#What-is-Google-Veo-2)
 3. [How to Access Google's Veo 2](#How-to-Access-Google's-Veo-2)
 4. [Sign Up for Beta Access](#Sign-Up-for-Beta-Access)
 5. [Access via Google Cloud Platform](#Access-via-Google-Cloud-Platform)
@@ -19,7 +19,7 @@ Veo 2 is one of [Google's latest and most intriguing AI-powered tools](https://d
 
 ![](https://github.com/Olamidecloud/Technical-Documentations/blob/62e2c088ca787cdd012ac7c38ee44458b4c97bd9/https___www.cometapi.com_wp-content_uploads_2025_03_Veo-1024x724.jpg)
 
-## What is Google's Veo 2
+## What is Google Veo 2
 
 [Veo 2](https://deepmind.google/technologies/veo/veo-2/) is a smart video creation and editing tool powered by AI, designed to make it easy for anyone to produce high-quality videos with minimal effort. It uses advanced technology to automate time-consuming tasks like cutting clips, trimming footage, syncing audio, and adding visual effects.
 
