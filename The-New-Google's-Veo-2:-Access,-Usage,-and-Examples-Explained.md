@@ -2,16 +2,8 @@
 1. [Introduction](#Introduction)
 2. [What is Google Veo 2](#What-is-Google-Veo-2)
 3. [How to Access Google Veo 2](#How-to-Access-Google-Veo-2)
-4. [1. Sign Up for Beta Access](#1.-Sign-Up-for-Beta-Access)
-5. [Access via Google Cloud Platform](#Access-via-Google-Cloud-Platform)
-6. [Subscription Plans & Pricing](#Subscription-Plans-&-Pricing)
-7. [Seamless Integration with Google Services](#Seamless-Integration-with-Google-Services)
-8. [Real-Life Applications of Google’s Veo 2](#Real-Life-Applications-of-Google’s-Veo-2)
-9. [Example 1 As a Social Media Influencer](#Example-1-As-a-Social-Media-Influencer)
-10. [Example 2 As a Small Business Promotions](#Example-2-As-a-Small-Business-Promotions)
-11. [Example 3 For Online Educator Creating Course Content](#Example-3-For-Online-Educator-Creating-Course-Content)
-12. [Example 4 For Event Planner Showcasing Highlights](#Example-4-For-Event-Planner-Showcasing-Highlights)
-13. [Example 5 For News & Media Journalist Covering Stories](#Example-5-For-News-&-Media-Journalist-Covering-Stories)
+4. [Real-Life Applications of Google Veo 2](#Real-Life-Applications-of-Google-Veo-2)
+
 
 # Introduction
 
