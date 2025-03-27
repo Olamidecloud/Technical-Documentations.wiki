@@ -3,6 +3,7 @@
 2. [What is Google Veo 2](#What-is-Google-Veo-2)
 3. [How to Access Google Veo 2](#How-to-Access-Google-Veo-2)
 4. [Real Life Applications of Google Veo 2](#Real-Life-Applications-of-Google-Veo-2)
+5. [EXLANATORY ILLUSTRATIONS](#EXLANATORY-ILLUSTRATIONS)
 
 
 # Introduction
@@ -90,6 +91,7 @@ A journalist can use Veo 2 to quickly edit and publish breaking news videos. The
 
 This allows journalists to publish high-quality news reports faster on platforms like YouTube, Twitter, or online news sites.
 
+## EXLANATORY ILLUSTRATIONS
 Want To Watch More Visuals About This? Start Here!
 
 <div align="left"> 
