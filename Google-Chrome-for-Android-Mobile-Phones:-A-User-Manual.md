@@ -2,6 +2,7 @@
 1. [Introduction](#Introduction)
 2. [What is Google Chrome](#What-is-Google-Chrome)
 3. [Why Go With Google Chrome](#Why-Go-With-Google-Chrome)
+4. [How to use Google Chrome](#How-to-use-Google-Chrome)
 
 
 
@@ -39,5 +40,12 @@ If you do not have a Google Chrome browser on your android smartphone, which is 
 - Click the search button and in the search box, search for **"Google Chrome"**
 - Click **"Install"** to download the application on your android mobile phone.
 After these steps, your phone should display like the image below, after downloading is done, please click **"Open"** to start using the application
-![]
+![](https://github.com/Olamidecloud/Technical-Documentations/blob/2e129e514001e9fbdc077d98b3a195af58c896c5/ChatGPT%20Image%20Apr%208%2C%202025%2C%2003_52_42%20PM.png)
+
+## How to use Google Chrome
+After opening the Google Chrome web browser on your mobile device, the first display you will see is the homepage.
+
+### Homepage features
+- The Search box is where you type in the questions or web pages you want the Google Chrome browser to display to you. The Search box has three ways information can be searched on Google Chrome. 
+- Refresh icon, The red arrow in the image below shows the ‘refresh’ icon. When this icon is tapped, the web browser opens a new tab where you type in a new query, but this option deletes the previously opened web page.
 
